@@ -1,0 +1,541 @@
+﻿date,num_uk,ci_lower,ci_upper,series_id
+Q2 2011,7.2,6.8,7.6,life_satisfaction
+Q3 2011,6.7,6.4,7,life_satisfaction
+Q4 2011,6.1,5.7,6.4,life_satisfaction
+Q1 2012,6.4,6.1,6.7,life_satisfaction
+Q2 2012,5.9,5.7,6.2,life_satisfaction
+Q3 2012,5.6,5.3,5.9,life_satisfaction
+Q4 2012,5.5,5.2,5.8,life_satisfaction
+Q1 2013,5.8,5.5,6.1,life_satisfaction
+Q2 2013,5.7,5.4,6,life_satisfaction
+Q3 2013,5.6,5.3,5.9,life_satisfaction
+Q4 2013,5.7,5.4,6,life_satisfaction
+Q1 2014,5.3,5,5.6,life_satisfaction
+Q2 2014,4.8,4.5,5.1,life_satisfaction
+Q3 2014,5,4.7,5.2,life_satisfaction
+Q4 2014,4.9,4.6,5.1,life_satisfaction
+Q1 2015,4.4,4.2,4.7,life_satisfaction
+Q2 2015,4.4,4.1,4.7,life_satisfaction
+Q3 2015,4.6,4.4,4.9,life_satisfaction
+Q4 2015,4.6,4.3,4.9,life_satisfaction
+Q1 2016,4.7,4.4,5,life_satisfaction
+Q2 2016,4.4,4.1,4.7,life_satisfaction
+Q3 2016,4.7,4.4,5,life_satisfaction
+Q4 2016,4.4,4.1,4.7,life_satisfaction
+Q1 2017,4.7,4.4,5,life_satisfaction
+Q2 2017,4.3,4.1,4.6,life_satisfaction
+Q3 2017,4.4,4.1,4.6,life_satisfaction
+Q4 2017,4.4,4.1,4.7,life_satisfaction
+Q1 2018,4.6,4.3,4.9,life_satisfaction
+Q2 2018,4.3,4.1,4.6,life_satisfaction
+Q3 2018,4.2,3.9,4.5,life_satisfaction
+Q4 2018,4.4,4.1,4.6,life_satisfaction
+Q1 2019,4.5,4.2,4.7,life_satisfaction
+Q2 2019,4.5,4.2,4.7,life_satisfaction
+Q3 2019,4.8,4.5,5.1,life_satisfaction
+Q4 2019,4.5,4.2,4.7,life_satisfaction
+Q1 2020,4.8,4.5,5.1,life_satisfaction
+Q2 2020,5.2,4.8,5.6,life_satisfaction
+Q3 2020,5.3,4.9,5.7,life_satisfaction
+Q4 2020,6,5.6,6.4,life_satisfaction
+Q1 2021,6.4,6,6.8,life_satisfaction
+Q2 2021,4.7,4.4,5.1,life_satisfaction
+Q3 2021,4.7,4.3,5,life_satisfaction
+Q4 2021,4.5,4.1,5,life_satisfaction
+Q1 2022,4.8,4.4,5.1,life_satisfaction
+Q2 2022,5,4.6,5.4,life_satisfaction
+Q3 2022,4.9,4.5,5.3,life_satisfaction
+Q4 2022,5.4,4.9,5.9,life_satisfaction
+Q1 2023,5.8,5.3,6.3,life_satisfaction
+Q2 2023,5,4.6,5.5,life_satisfaction
+Q3 2023,5.3,4.8,5.9,life_satisfaction
+Q4 2023,5.8,5.3,6.3,life_satisfaction
+Q1 2024,5.3,4.9,5.7,life_satisfaction
+Q2 2024,5.4,4.8,6,life_satisfaction
+Q3 2024,4.7,4.3,5.1,life_satisfaction
+Q4 2024,5.3,4.8,5.7,life_satisfaction
+Q1 2025,4.9,4.6,5.3,life_satisfaction
+Q2 2025,5.1,4.6,5.5,life_satisfaction
+Q3 2025,5.1,4.7,5.5,life_satisfaction
+Q4 2025,4.9,4.6,5.3,life_satisfaction
+Q1 2020,74.4,73.9,74.9,health_status
+Q2 2020,74.8,74.3,75.3,health_status
+Q3 2020,75.8,75.3,76.2,health_status
+Q4 2020,76,75.5,76.4,health_status
+Q1 2021,75.4,74.9,75.8,health_status
+Q2 2021,74.5,74.1,75,health_status
+Q3 2021,74.4,74,74.8,health_status
+Q4 2021,74.1,73.6,74.6,health_status
+Q1 2022,73.4,73,73.9,health_status
+Q2 2022,72.7,72.2,73.1,health_status
+Q3 2022,71.9,71.4,72.4,health_status
+Q4 2022,71.9,71.4,72.5,health_status
+Q1 2023,71.9,71.4,72.5,health_status
+Q2 2023,71.8,71.2,72.4,health_status
+Q3 2023,71.6,71,72.2,health_status
+Q4 2023,71.2,70.5,71.8,health_status
+Q1 2024,71.2,70.7,71.8,health_status
+Q2 2024,71.2,70.7,71.7,health_status
+Q3 2024,71.1,70.6,71.6,health_status
+Q4 2024,71,70.5,71.6,health_status
+Q1 2025,71,70.5,71.5,health_status
+Q2 2025,71.2,70.7,71.7,health_status
+Q3 2025,71.2,70.7,71.7,health_status
+Q4 2025,70.9,70.4,71.4,health_status
+Q1 2026,70.4,69.9,70.9,health_status
+Q1 2010,15.5,,,neet
+Q2 2010,14.7,,,neet
+Q3 2010,15.3,,,neet
+Q4 2010,15.9,,,neet
+Q1 2011,15.3,,,neet
+Q2 2011,15.8,,,neet
+Q3 2011,16.9,,,neet
+Q4 2011,16.5,,,neet
+Q1 2012,16.2,,,neet
+Q2 2012,16.2,,,neet
+Q3 2012,15,,,neet
+Q4 2012,14.8,14.1,15.5,neet
+Q1 2013,15,14.3,15.7,neet
+Q2 2013,14.9,14.2,15.6,neet
+Q3 2013,14.9,14.2,15.6,neet
+Q4 2013,14.2,13.5,14.9,neet
+Q1 2014,13.4,12.7,14.1,neet
+Q2 2014,13.2,12.5,13.9,neet
+Q3 2014,13.3,12.5,13.9,neet
+Q4 2014,13.3,12.7,14.1,neet
+Q1 2015,12.9,12.2,13.6,neet
+Q2 2015,12.7,12,13.4,neet
+Q3 2015,11.8,11,12.4,neet
+Q4 2015,11.9,11.2,12.6,neet
+Q1 2016,12,11.3,12.7,neet
+Q2 2016,11.7,11,12.4,neet
+Q3 2016,12,11.2,12.6,neet
+Q4 2016,11.5,10.9,12.3,neet
+Q1 2017,11.2,10.5,11.9,neet
+Q2 2017,11.2,10.4,11.8,neet
+Q3 2017,11.3,10.4,11.8,neet
+Q4 2017,11.3,10.5,11.9,neet
+Q1 2018,11.4,10.8,12.2,neet
+Q2 2018,11.1,10.5,11.9,neet
+Q3 2018,10.9,10.1,11.7,neet
+Q4 2018,11.3,10.5,12.1,neet
+Q1 2019,11.2,10.5,11.9,neet
+Q2 2019,11.5,10.8,12.2,neet
+Q3 2019,11.5,10.7,12.3,neet
+Q4 2019,10.7,9.9,11.5,neet
+Q1 2020,11.5,10.7,12.3,neet
+Q2 2020,11.6,10.7,12.5,neet
+Q3 2020,11.2,10.2,12.2,neet
+Q4 2020,11.7,10.8,12.6,neet
+Q1 2021,10.7,9.9,11.5,neet
+Q2 2021,9.7,8.9,10.5,neet
+Q3 2021,10.3,9.4,11.2,neet
+Q4 2021,10.3,9.4,11.2,neet
+Q1 2022,10.6,9.7,11.5,neet
+Q2 2022,10.5,9.6,11.4,neet
+Q3 2022,10.5,9.5,11.5,neet
+Q4 2022,11.7,10.6,12.8,neet
+Q1 2023,11.6,10.5,12.7,neet
+Q2 2023,11.7,10.6,12.8,neet
+Q3 2023,12,,,neet
+Q4 2023,12,10.7,13.3,neet
+Q1 2024,12.9,11.7,14.1,neet
+Q2 2024,12.6,11.5,13.7,neet
+Q3 2024,13,11.8,14.2,neet
+Q4 2024,13.2,12.1,14.3,neet
+Q1 2025,12.5,11.5,13.5,neet
+Q2 2025,12.8,11.8,13.8,neet
+Q3 2025,12.7,11.7,13.7,neet
+Q4 2025,12.8,11.9,13.7,neet
+Q1 2026,13.5,12.6,14.4,neet
+Q1 1955,2858,,,gdp
+Q2 1955,2857,,,gdp
+Q3 1955,2902,,,gdp
+Q4 1955,2881,,,gdp
+Q1 1956,2914,,,gdp
+Q2 1956,2908,,,gdp
+Q3 1956,2901,,,gdp
+Q4 1956,2916,,,gdp
+Q1 1957,2965,,,gdp
+Q2 1957,2961,,,gdp
+Q3 1957,2939,,,gdp
+Q4 1957,2946,,,gdp
+Q1 1958,3006,,,gdp
+Q2 1958,2928,,,gdp
+Q3 1958,2988,,,gdp
+Q4 1958,2993,,,gdp
+Q1 1959,3007,,,gdp
+Q2 1959,3050,,,gdp
+Q3 1959,3109,,,gdp
+Q4 1959,3181,,,gdp
+Q1 1960,3255,,,gdp
+Q2 1960,3226,,,gdp
+Q3 1960,3267,,,gdp
+Q4 1960,3278,,,gdp
+Q1 1961,3326,,,gdp
+Q2 1961,3332,,,gdp
+Q3 1961,3309,,,gdp
+Q4 1961,3294,,,gdp
+Q1 1962,3302,,,gdp
+Q2 1962,3325,,,gdp
+Q3 1962,3340,,,gdp
+Q4 1962,3323,,,gdp
+Q1 1963,3334,,,gdp
+Q2 1963,3472,,,gdp
+Q3 1963,3481,,,gdp
+Q4 1963,3554,,,gdp
+Q1 1964,3572,,,gdp
+Q2 1964,3632,,,gdp
+Q3 1964,3639,,,gdp
+Q4 1964,3689,,,gdp
+Q1 1965,3673,,,gdp
+Q2 1965,3669,,,gdp
+Q3 1965,3693,,,gdp
+Q4 1965,3711,,,gdp
+Q1 1966,3713,,,gdp
+Q2 1966,3729,,,gdp
+Q3 1966,3736,,,gdp
+Q4 1966,3715,,,gdp
+Q1 1967,3760,,,gdp
+Q2 1967,3807,,,gdp
+Q3 1967,3818,,,gdp
+Q4 1967,3833,,,gdp
+Q1 1968,3971,,,gdp
+Q2 1968,3950,,,gdp
+Q3 1968,4022,,,gdp
+Q4 1968,4031,,,gdp
+Q1 1969,4020,,,gdp
+Q2 1969,4045,,,gdp
+Q3 1969,4065,,,gdp
+Q4 1969,4080,,,gdp
+Q1 1970,4052,,,gdp
+Q2 1970,4145,,,gdp
+Q3 1970,4179,,,gdp
+Q4 1970,4212,,,gdp
+Q1 1971,4187,,,gdp
+Q2 1971,4256,,,gdp
+Q3 1971,4325,,,gdp
+Q4 1971,4339,,,gdp
+Q1 1972,4345,,,gdp
+Q2 1972,4456,,,gdp
+Q3 1972,4465,,,gdp
+Q4 1972,4532,,,gdp
+Q1 1973,4752,,,gdp
+Q2 1973,4758,,,gdp
+Q3 1973,4714,,,gdp
+Q4 1973,4695,,,gdp
+Q1 1974,4564,,,gdp
+Q2 1974,4630,,,gdp
+Q3 1974,4657,,,gdp
+Q4 1974,4589,,,gdp
+Q1 1975,4591,,,gdp
+Q2 1975,4516,,,gdp
+Q3 1975,4503,,,gdp
+Q4 1975,4553,,,gdp
+Q1 1976,4630,,,gdp
+Q2 1976,4623,,,gdp
+Q3 1976,4681,,,gdp
+Q4 1976,4780,,,gdp
+Q1 1977,4784,,,gdp
+Q2 1977,4752,,,gdp
+Q3 1977,4783,,,gdp
+Q4 1977,4864,,,gdp
+Q1 1978,4910,,,gdp
+Q2 1978,4966,,,gdp
+Q3 1978,5033,,,gdp
+Q4 1978,5076,,,gdp
+Q1 1979,5059,,,gdp
+Q2 1979,5278,,,gdp
+Q3 1979,5160,,,gdp
+Q4 1979,5210,,,gdp
+Q1 1980,5157,,,gdp
+Q2 1980,5054,,,gdp
+Q3 1980,5048,,,gdp
+Q4 1980,4996,,,gdp
+Q1 1981,4991,,,gdp
+Q2 1981,5006,,,gdp
+Q3 1981,5066,,,gdp
+Q4 1981,5074,,,gdp
+Q1 1982,5084,,,gdp
+Q2 1982,5138,,,gdp
+Q3 1982,5149,,,gdp
+Q4 1982,5183,,,gdp
+Q1 1983,5284,,,gdp
+Q2 1983,5320,,,gdp
+Q3 1983,5380,,,gdp
+Q4 1983,5418,,,gdp
+Q1 1984,5462,,,gdp
+Q2 1984,5405,,,gdp
+Q3 1984,5441,,,gdp
+Q4 1984,5536,,,gdp
+Q1 1985,5587,,,gdp
+Q2 1985,5702,,,gdp
+Q3 1985,5697,,,gdp
+Q4 1985,5698,,,gdp
+Q1 1986,5754,,,gdp
+Q2 1986,5802,,,gdp
+Q3 1986,5836,,,gdp
+Q4 1986,5945,,,gdp
+Q1 1987,5984,,,gdp
+Q2 1987,6070,,,gdp
+Q3 1987,6218,,,gdp
+Q4 1987,6286,,,gdp
+Q1 1988,6386,,,gdp
+Q2 1988,6417,,,gdp
+Q3 1988,6492,,,gdp
+Q4 1988,6540,,,gdp
+Q1 1989,6568,,,gdp
+Q2 1989,6604,,,gdp
+Q3 1989,6611,,,gdp
+Q4 1989,6605,,,gdp
+Q1 1990,6634,,,gdp
+Q2 1990,6674,,,gdp
+Q3 1990,6595,,,gdp
+Q4 1990,6556,,,gdp
+Q1 1991,6518,,,gdp
+Q2 1991,6504,,,gdp
+Q3 1991,6488,,,gdp
+Q4 1991,6492,,,gdp
+Q1 1992,6487,,,gdp
+Q2 1992,6473,,,gdp
+Q3 1992,6500,,,gdp
+Q4 1992,6547,,,gdp
+Q1 1993,6577,,,gdp
+Q2 1993,6602,,,gdp
+Q3 1993,6658,,,gdp
+Q4 1993,6699,,,gdp
+Q1 1994,6762,,,gdp
+Q2 1994,6819,,,gdp
+Q3 1994,6883,,,gdp
+Q4 1994,6908,,,gdp
+Q1 1995,6940,,,gdp
+Q2 1995,6950,,,gdp
+Q3 1995,7024,,,gdp
+Q4 1995,7042,,,gdp
+Q1 1996,7088,,,gdp
+Q2 1996,7106,,,gdp
+Q3 1996,7165,,,gdp
+Q4 1996,7257,,,gdp
+Q1 1997,7369,,,gdp
+Q2 1997,7446,,,gdp
+Q3 1997,7508,,,gdp
+Q4 1997,7613,,,gdp
+Q1 1998,7662,,,gdp
+Q2 1998,7701,,,gdp
+Q3 1998,7706,,,gdp
+Q4 1998,7749,,,gdp
+Q1 1999,7795,,,gdp
+Q2 1999,7817,,,gdp
+Q3 1999,7941,,,gdp
+Q4 1999,8061,,,gdp
+Q1 2000,8162,,,gdp
+Q2 2000,8214,,,gdp
+Q3 2000,8256,,,gdp
+Q4 2000,8297,,,gdp
+Q1 2001,8358,,,gdp
+Q2 2001,8384,,,gdp
+Q3 2001,8415,,,gdp
+Q4 2001,8428,,,gdp
+Q1 2002,8445,,,gdp
+Q2 2002,8480,,,gdp
+Q3 2002,8520,,,gdp
+Q4 2002,8567,,,gdp
+Q1 2003,8629,,,gdp
+Q2 2003,8699,,,gdp
+Q3 2003,8779,,,gdp
+Q4 2003,8836,,,gdp
+Q1 2004,8852,,,gdp
+Q2 2004,8883,,,gdp
+Q3 2004,8898,,,gdp
+Q4 2004,8921,,,gdp
+Q1 2005,8973,,,gdp
+Q2 2005,9030,,,gdp
+Q3 2005,9097,,,gdp
+Q4 2005,9177,,,gdp
+Q1 2006,9194,,,gdp
+Q2 2006,9203,,,gdp
+Q3 2006,9199,,,gdp
+Q4 2006,9213,,,gdp
+Q1 2007,9295,,,gdp
+Q2 2007,9364,,,gdp
+Q3 2007,9433,,,gdp
+Q4 2007,9493,,,gdp
+Q1 2008,9509,,,gdp
+Q2 2008,9439,,,gdp
+Q3 2008,9267,,,gdp
+Q4 2008,9055,,,gdp
+Q1 2009,8857,,,gdp
+Q2 2009,8815,,,gdp
+Q3 2009,8809,,,gdp
+Q4 2009,8821,,,gdp
+Q1 2010,8877,,,gdp
+Q2 2010,8960,,,gdp
+Q3 2010,8994,,,gdp
+Q4 2010,8980,,,gdp
+Q1 2011,8976,,,gdp
+Q2 2011,8953,,,gdp
+Q3 2011,8954,,,gdp
+Q4 2011,8946,,,gdp
+Q1 2012,9015,,,gdp
+Q2 2012,8995,,,gdp
+Q3 2012,9074,,,gdp
+Q4 2012,9045,,,gdp
+Q1 2013,9054,,,gdp
+Q2 2013,9099,,,gdp
+Q3 2013,9152,,,gdp
+Q4 2013,9195,,,gdp
+Q1 2014,9251,,,gdp
+Q2 2014,9321,,,gdp
+Q3 2014,9380,,,gdp
+Q4 2014,9425,,,gdp
+Q1 2015,9436,,,gdp
+Q2 2015,9462,,,gdp
+Q3 2015,9480,,,gdp
+Q4 2015,9518,,,gdp
+Q1 2016,9547,,,gdp
+Q2 2016,9598,,,gdp
+Q3 2016,9627,,,gdp
+Q4 2016,9674,,,gdp
+Q1 2017,9753,,,gdp
+Q2 2017,9823,,,gdp
+Q3 2017,9877,,,gdp
+Q4 2017,9939,,,gdp
+Q1 2018,9935,,,gdp
+Q2 2018,9944,,,gdp
+Q3 2018,9963,,,gdp
+Q4 2018,9963,,,gdp
+Q1 2019,10001,,,gdp
+Q2 2019,10009,,,gdp
+Q3 2019,10060,,,gdp
+Q4 2019,10056,,,gdp
+Q1 2020,9776,,,gdp
+Q2 2020,7827,,,gdp
+Q3 2020,9146,,,gdp
+Q4 2020,9263,,,gdp
+Q1 2021,9155,,,gdp
+Q2 2021,9786,,,gdp
+Q3 2021,9927,,,gdp
+Q4 2021,10039,,,gdp
+Q1 2022,10116,,,gdp
+Q2 2022,10147,,,gdp
+Q3 2022,10124,,,gdp
+Q4 2022,10118,,,gdp
+Q1 2023,10090,,,gdp
+Q2 2023,10062,,,gdp
+Q3 2023,10010,,,gdp
+Q4 2023,9950,,,gdp
+Q1 2024,9995,,,gdp
+Q2 2024,10029,,,gdp
+Q3 2024,10041,,,gdp
+Q4 2024,10076,,,gdp
+Q1 2025,10126,,,gdp
+Q2 2025,10132,,,gdp
+Q3 2025,10144,,,gdp
+Q4 2025,10155,,,gdp
+Q1 2026,10215,,,gdp
+1990,790.8,,,ghg_emissions
+1991,800.6,,,ghg_emissions
+1992,780.4,,,ghg_emissions
+1993,761.4,,,ghg_emissions
+1994,748.7,,,ghg_emissions
+1995,742.7,,,ghg_emissions
+1996,763.5,,,ghg_emissions
+1997,739.7,,,ghg_emissions
+1998,738.8,,,ghg_emissions
+1999,710.7,,,ghg_emissions
+2000,712.3,,,ghg_emissions
+2001,716.3,,,ghg_emissions
+2002,694.9,,,ghg_emissions
+2003,703,,,ghg_emissions
+2004,699.4,,,ghg_emissions
+2005,692.3,,,ghg_emissions
+2006,688.3,,,ghg_emissions
+2007,674.8,,,ghg_emissions
+2008,652.7,,,ghg_emissions
+2009,596.9,,,ghg_emissions
+2010,612,,,ghg_emissions
+2011,567.8,,,ghg_emissions
+2012,585.1,,,ghg_emissions
+2013,573,,,ghg_emissions
+2014,530.7,,,ghg_emissions
+2015,510.7,,,ghg_emissions
+2016,483.2,,,ghg_emissions
+2017,471.8,,,ghg_emissions
+2018,464.1,,,ghg_emissions
+2019,447.5,,,ghg_emissions
+2020,407.5,,,ghg_emissions
+2021,422.2,,,ghg_emissions
+2022,404,,,ghg_emissions
+2023,383.9,,,ghg_emissions
+2024,373.4,,,ghg_emissions
+2025,366.6,,,ghg_emissions
+2011 to 2013,62.7,62.6,62.9,healthy_life_male
+2012 to 2014,62.9,62.7,63,healthy_life_male
+2013 to 2015,63,62.8,63.1,healthy_life_male
+2014 to 2016,63,62.8,63.2,healthy_life_male
+2015 to 2017 ,63.1,62.9,63.2,healthy_life_male
+2016 to 2018,63,62.9,63.2,healthy_life_male
+2017 to 2019 ,62.9,62.7,63.1,healthy_life_male
+2018 to 2020,62.8,62.6,63,healthy_life_male
+2019 to 2021,62.4,62.3,62.6,healthy_life_male
+2020 to 2022,62,61.8,62.2,healthy_life_male
+2021 to 2023 ,61.3,61.1,61.5,healthy_life_male
+2022 to 2024,60.7,60.5,60.9,healthy_life_male
+2011 to 2013,63.7,63.6,63.9,healthy_life_female
+2012 to 2014,63.7,63.6,63.9,healthy_life_female
+2013 to 2015,63.9,63.8,64.1,healthy_life_female
+2014 to 2016,63.8,63.7,64,healthy_life_female
+2015 to 2017 ,63.8,63.6,63.9,healthy_life_female
+2016 to 2018,63.8,63.6,64,healthy_life_female
+2017 to 2019 ,63.5,63.3,63.6,healthy_life_female
+2018 to 2020,63.7,63.5,63.9,healthy_life_female
+2019 to 2021,63.4,63.2,63.6,healthy_life_female
+2020 to 2022,62.4,62.2,62.7,healthy_life_female
+2021 to 2023 ,61.6,61.3,61.8,healthy_life_female
+2022 to 2024,60.9,60.7,61.2,healthy_life_female
+2004,1.2,,,renewables
+2005,1.4,,,renewables
+2006,1.6,,,renewables
+2007,1.8,,,renewables
+2008,2.8,,,renewables
+2009,3.3,,,renewables
+2010,3.5,,,renewables
+2011,4.3,,,renewables
+2012,4.5,,,renewables
+2013,5.5,,,renewables
+2014,6.8,,,renewables
+2015,7.9,,,renewables
+2016,8.1,,,renewables
+2017,9.1,,,renewables
+2018,10.3,,,renewables
+2019,11.6,,,renewables
+2020,14.3,,,renewables
+2021,13.2,,,renewables
+2022,14.3,,,renewables
+2023,15.7,,,renewables
+2024,16.2,,,renewables
+11 to 22 January 2023,23.3,20.5,26.0,trust_govt
+22 March to 2 April 2023,23.5,21.4,25.5,trust_govt
+28 June to 9 July 2023,23.1,20.5,25.7,trust_govt
+23 August to 3 September 2023,22.8,20.5,25.2,trust_govt
+15 to 26 November 2023,19.5,17.2,21.8,trust_govt
+14 to 25 February 2024,22.2,19.6,24.8,trust_govt
+24 April to 6 May 2024,21.2,18.9,23.6,trust_govt
+4 to 29 September 2024,27.6,25.3,29.9,trust_govt
+4 December 2024 to 5 January 2025,27.9,25.3,30.6,trust_govt
+4 June to 29 June 2025,26.2,24.2,28.1,trust_govt
+3 December 2025 to 4 January 2026,21.9,19.6,24.2,trust_govt
+4 to 29 March 2026,29.2,26.8,31.6,trust_govt
+22 June to 3 July 2022,66.8,64.2,69.5,trust_others
+11 to 22 January 2023,66.4,63.3,69.5,trust_others
+22 March to 2 April 2023,65.2,62.8,67.5,trust_others
+28 June to 9 July 2023,63.4,60.4,66.4,trust_others
+23 August to 3 September 2023,66.9,64.2,69.6,trust_others
+15 to 26 November 2023,65.9,63.1,68.8,trust_others
+14 to 25 February 2024,62.3,59.3,65.3,trust_others
+24 April to 6 May 2024,65.1,62.3,68.0,trust_others
+4 to 29 September 2024,64.8,62.3,67.2,trust_others
+4 December 2024 to 5 January 2025,65.7,62.9,68.4,trust_others
+4 June to 29 June 2025,64.8,62.6,66.9,trust_others
+3 December 2025 to 4 January 2026,65.0,62.3,67.7,trust_others
+4 to 29 March 2026,67.7,65.3,70.1,trust_others

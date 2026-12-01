@@ -231,8 +231,8 @@
 
     const formatted = formatChartEndValue(lastValue, {
       unitsChart: meta?.units_chart,
-      customDpEnabled: toBoolean(meta?.custom_dp_chart ?? meta?.custom_dp),
-      dpOverride: toNonNegativeIntOrNull(meta?.dp_chart ?? meta?.dp),
+      customDpEnabled: toBoolean(meta?.custom_dp),
+      dpOverride: toNonNegativeIntOrNull(meta?.custom_dp_number),
       hasDecimalTicks,
     });
 
@@ -325,8 +325,8 @@
 
     const formatted = formatChartEndValue(comparisonValue, {
       unitsChart: meta?.units_chart,
-      customDpEnabled: toBoolean(meta?.custom_dp_chart ?? meta?.custom_dp),
-      dpOverride: toNonNegativeIntOrNull(meta?.dp_chart ?? meta?.dp),
+      customDpEnabled: toBoolean(meta?.custom_dp),
+      dpOverride: toNonNegativeIntOrNull(meta?.custom_dp_number),
       hasDecimalTicks,
     });
 
@@ -743,7 +743,7 @@
   function getEndLabelDecimalPlaces(seriesId, row) {
     const meta = metadataBySeries?.[seriesId] ?? {};
     const hasCustomDp = toBoolean(meta.custom_dp);
-    const customDpValue = toNumberOrNaN(meta.dp);
+    const customDpValue = toNumberOrNaN(meta.custom_dp_number);
     if (
       hasCustomDp &&
       typeof customDpValue === "number" &&
@@ -848,8 +848,22 @@
 <Embed>
   <AnalyticsBanner {analyticsProps} hideBanner />
 
+  <Section
+    width="wide"
+    marginBottom={Boolean(data.dates?.notice_enabled && noticeLines.length)}
+  >
+    <div class="dashboard-introduction">
+      <h1>Measures of National Well-being</h1>
+      <p>
+        Key measures representing different aspects of our lives. These provide
+        measures of change across individual, community, and national
+        well-being.
+      </p>
+    </div>
+  </Section>
+
   {#if data.dates?.notice_enabled && noticeLines.length}
-    <Section width="wide">
+    <Section width="wide" marginBottom={false}>
       <Notice>
         {#each noticeLines as line}
           <p>
@@ -866,66 +880,68 @@
     </Section>
   {/if}
 
-  <Section width="wide">
-    <Twisty title="About the change labels" open={false}>
-      <div class="change-legend">
-        <p class="change-legend-title">
-          For each indicator change is classified by its relationship with
-          wellbeing and if there has been a statistically significant change.
-          More information on statistical significance see our
-          <a
-            href="https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/uncertaintyandhowwemeasureit#confidence-interval"
-            >Guidance on uncertainty</a
-          >.
-        </p>
-        <ul>
-          <li>
-            <ChangeIndicator
-              assessmentOverride="improved"
-              compact={true}
-              showLabel={false}
-            />
-            <span
-              >Direction of change is considered an improvement for wellbeing</span
-            >
-          </li>
-          <li>
-            <ChangeIndicator
-              assessmentOverride="worsened"
-              compact={true}
-              showLabel={false}
-            />
-            <span
-              >Direction of change is considered worsening for wellbeing</span
-            >
-          </li>
-          <li>
-            <ChangeIndicator
-              assessmentOverride="no change"
-              compact={true}
-              showLabel={false}
-            />
-            <span>No statistically significant change</span>
-          </li>
-          <li>
-            <ChangeIndicator
-              assessmentOverride="not assessed"
-              compact={true}
-              showLabel={false}
-            />
-            <span>Change has not been assessed.</span>
-          </li>
-        </ul>
-        <p class="change-legend-guide">
-          For more on the change indicators, including reasons why change may
-          not have been assessed, see the
-          <a
-            href="https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/ukmeasuresofnationalwellbeinguserguide"
-            >UK Measures of National Wellbeing user guide</a
-          >.
-        </p>
-      </div>
-    </Twisty>
+  <Section width="wide" marginBottom={false}>
+    <div class="change-guidance">
+      <Twisty title="About the change labels" open={false}>
+        <div class="change-legend">
+          <p class="change-legend-title">
+            For each indicator change is classified by its relationship with
+            wellbeing and if there has been a statistically significant change.
+            More information on statistical significance see our
+            <a
+              href="https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/uncertaintyandhowwemeasureit#confidence-interval"
+              >Guidance on uncertainty</a
+            >.
+          </p>
+          <ul>
+            <li>
+              <ChangeIndicator
+                assessmentOverride="improved"
+                compact={true}
+                showLabel={false}
+              />
+              <span
+                >Direction of change is considered an improvement for wellbeing</span
+              >
+            </li>
+            <li>
+              <ChangeIndicator
+                assessmentOverride="worsened"
+                compact={true}
+                showLabel={false}
+              />
+              <span
+                >Direction of change is considered worsening for wellbeing</span
+              >
+            </li>
+            <li>
+              <ChangeIndicator
+                assessmentOverride="no change"
+                compact={true}
+                showLabel={false}
+              />
+              <span>No statistically significant change</span>
+            </li>
+            <li>
+              <ChangeIndicator
+                assessmentOverride="not assessed"
+                compact={true}
+                showLabel={false}
+              />
+              <span>Change has not been assessed.</span>
+            </li>
+          </ul>
+          <p class="change-legend-guide">
+            For more on the change indicators, including reasons why change may
+            not have been assessed, see the
+            <a
+              href="https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/ukmeasuresofnationalwellbeinguserguide"
+              >UK Measures of National Wellbeing user guide</a
+            >.
+          </p>
+        </div>
+      </Twisty>
+    </div>
 
     <div class="intro-row">
       <p class="intro-text">
@@ -944,25 +960,19 @@
           {anyCardsExpanded ? "Close all cards" : "Expand all cards"}
         </Button>
       </div>
-
-      <div class="confidence-interval-legend">
-        <span class="confidence-interval-swatch" aria-hidden="true" />
-        <span
-          >Shaded area on charts is the likely range (95% confidence interval)</span
-        >
-      </div>
     </div>
 
     <div class="mobile-legend" aria-hidden="true">
       <span class="updated-dot" aria-hidden="true" />
       <span class="legend-text">Updated this week</span>
     </div>
+    <div class="confidence-interval-legend">
+      <span class="confidence-interval-swatch" aria-hidden="true" />
+      <span
+        >Shaded area on charts is the likely range (95% confidence interval)</span
+      >
+    </div>
   </Section>
-
-  <div class="first-divider">
-    <Divider hr="full" />
-  </div>
-
   {#each categorySections as section, sectionIndex}
     <Section width="wide">
       <section aria-label="{section.title} section">
@@ -1152,12 +1162,9 @@
                         yMinMode:
                           metadataBySeries[seriesId]?.yMinMode ?? "auto",
                         yPadding: metadataBySeries[seriesId]?.yPadding ?? 0.1,
-                        custom_dp_chart:
-                          metadataBySeries[seriesId]?.custom_dp_chart ??
-                          metadataBySeries[seriesId]?.custom_dp,
-                        dp_chart:
-                          metadataBySeries[seriesId]?.dp_chart ??
-                          metadataBySeries[seriesId]?.dp,
+                        custom_dp: metadataBySeries[seriesId]?.custom_dp,
+                        custom_dp_number:
+                          metadataBySeries[seriesId]?.custom_dp_number,
                       }}
                       overlaySeries={card.seriesEntries
                         .slice(1)
@@ -1283,6 +1290,9 @@
                                 {metadataBySeries}
                                 label={indicator.label}
                                 showSinceDate={true}
+                                comparisonChange={indicator.label === "year"
+                                  ? row.year_over_year_change
+                                  : row.period_over_period_change}
                                 comparisonDate={indicator.label === "year"
                                   ? row.year_over_year_date
                                   : row.period_over_period_date}
@@ -1316,6 +1326,9 @@
                                 {metadataBySeries}
                                 label={indicator.label}
                                 showSinceDate={true}
+                                comparisonChange={indicator.label === "year"
+                                  ? secondaryRow.year_over_year_change
+                                  : secondaryRow.period_over_period_change}
                                 comparisonDate={indicator.label === "year"
                                   ? secondaryRow.year_over_year_date
                                   : secondaryRow.period_over_period_date}
@@ -1343,6 +1356,9 @@
                               {metadataBySeries}
                               label={indicator.label}
                               showSinceDate={true}
+                              comparisonChange={indicator.label === "year"
+                                ? row.year_over_year_change
+                                : row.period_over_period_change}
                               comparisonDate={indicator.label === "year"
                                 ? row.year_over_year_date
                                 : row.period_over_period_date}
@@ -1797,6 +1813,10 @@
       max-width: 100% !important;
       width: 100% !important;
     }
+  }
+
+  h1 {
+    font-weight: 700;
   }
 
   h2 {
@@ -2425,9 +2445,23 @@
     color: #666;
   }
 
+  .dashboard-introduction {
+    margin-bottom: 24px;
+  }
+
+  .dashboard-introduction p {
+    margin-bottom: 0;
+  }
+
+  .change-guidance {
+    margin-bottom: 20px;
+  }
+
   .intro-row {
     max-width: 950px;
-    margin: 0 auto;
+    margin: 0 auto 16px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #d9d9d9;
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
@@ -2492,14 +2526,10 @@
     display: flex;
     align-items: flex-start;
     gap: 11px;
-    grid-column: 1 / -1;
+    margin-bottom: 24px;
     color: #666;
-    font-size: 18px;
-    line-height: 1.2;
-  }
-
-  .confidence-interval-legend span {
-    margin-top: 3px;
+    font-size: 16px;
+    line-height: 1.4;
   }
 
   .confidence-interval-legend .confidence-interval-swatch {
@@ -2522,6 +2552,15 @@
 
   /* Mobile breakpoints: below 720px - shared styles */
   @media screen and (max-width: 720px) {
+    .intro-row {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+
+    .cards-controls {
+      justify-content: flex-start;
+    }
+
     h2 {
       padding: 0 0 4px 0;
     }
@@ -2759,10 +2798,6 @@
       padding: 12px 4px;
     }
 
-    .intro-row {
-      gap: 8px;
-    }
-
     .cards-controls {
       justify-content: flex-start;
     }
@@ -2775,10 +2810,6 @@
       justify-content: flex-start;
       gap: 8px;
     }
-  }
-
-  .first-divider {
-    margin-top: -25px;
   }
 
   /* Download section styles */

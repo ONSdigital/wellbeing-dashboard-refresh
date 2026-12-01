@@ -275,14 +275,14 @@ long_df <- purrr::pmap_dfr(
 ) %>%
   filter(!is.na(date))
 
-# Per-series dp from metadata (chart dp, then fallback)
+# Per-series dp from metadata (custom dp, then fallback)
 series_dp <- metadata_df %>%
   transmute(
     series_id = str_trim(as.character(series_id)),
     dp = dplyr::coalesce(
       if_else(
-        as.logical(as.character(custom_dp_chart)),
-        suppressWarnings(as.integer(dp_chart)),
+        as.logical(as.character(custom_dp)),
+        suppressWarnings(as.integer(custom_dp_number)),
         NA_integer_
       ),
       default_dp

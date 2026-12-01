@@ -17,8 +17,8 @@ This table describes the current columns in [static/data/metadata.csv](static/da
 | units_chart | Active | Number format for chart and card values: percentage, number, or GBP currency, for example gbp or £. |
 | unit_suffix | Active | Text appended to latest and comparison values, for example " years". Include a leading space when needed. |
 | index | Active | Set TRUE when data is indexed at 100. Affects chart axis limits. |
-| custom_dp_chart | Active but currently unused | TRUE enables the decimal-place override in dp_chart for chart and card value labels. Otherwise precision is automatic. |
-| dp_chart | Active When Enabled | Sets number of decimal places when custom_dp_chart is TRUE.  |
+| custom_dp | Active but currently unused | TRUE enables the decimal-place override in custom_dp_number for latest and comparison card values and chart screen-reader descriptions, not axis tick labels. Otherwise precision is automatic. |
+| custom_dp_number | Active When Enabled | Sets number of decimal places when custom_dp is TRUE. |
 | thousands | Active but currently unused | TRUE divides displayed chart and card values by 1,000 and adds a thousands label to the chart. |
 | yMinMode | Active but currently unused | Chart lower-axis mode: auto (default), zero (baseline), data (data minimum), or above-zero (data minimum when positive, otherwise baseline). For index charts the baseline is 100. |
 | data_source | Active | Source text shown beneath the chart |
@@ -40,4 +40,4 @@ data_frequency and indicator_period are currently monthly for every row, but nei
 
 ## Export Precision
 
-custom_dp_indicator and dp_indicator have been removed. The R transformation now uses enabled chart precision, otherwise source_max_dp, and retains one additional decimal place after selecting that precision. Display formatting remains separate from export rounding.
+custom_dp_indicator and dp_indicator have been removed. The R transformation uses custom_dp_number when custom_dp is TRUE, otherwise source_max_dp, and retains one additional decimal place after selecting that precision. Display formatting remains separate from export rounding.

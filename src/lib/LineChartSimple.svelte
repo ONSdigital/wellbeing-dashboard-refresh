@@ -190,8 +190,8 @@
   const yTickCount = 5;
 
   // Optional decimal place override for the last-point label (from metadata.csv)
-  $: customDpEnabled = toBoolean(meta?.custom_dp_chart ?? meta?.custom_dp);
-  $: dpOverride = toNonNegativeIntOrNull(meta?.dp_chart ?? meta?.dp);
+  $: customDpEnabled = toBoolean(meta?.custom_dp);
+  $: dpOverride = toNonNegativeIntOrNull(meta?.custom_dp_number);
 
   // Data min/max
   let dataYMin = 0;

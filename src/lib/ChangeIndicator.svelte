@@ -18,6 +18,7 @@
   export let comparisonDate = null;
   export let comparisonValueText = "";
   export let comparisonDateText = "";
+  export let comparisonChange = null;
 
   // Colours
   export let noChangeBackground = "#E2E6ED";
@@ -94,11 +95,14 @@
   const shouldBreakSinceDateLine =
     includesMonthOrQuarter(sinceDateText) && !isCustomDateRange(sinceDateText);
 
-  const comparisonPrefix =
-    assessment === "improved"
-      ? "Up from"
-      : assessment === "worsened"
-      ? "Down from"
+  $: comparisonPrefix =
+    (assessment === "improved" || assessment === "worsened") &&
+    Number.isFinite(comparisonChange)
+      ? comparisonChange > 0
+        ? "Up from"
+        : comparisonChange < 0
+        ? "Down from"
+        : "From"
       : "From";
 </script>
 

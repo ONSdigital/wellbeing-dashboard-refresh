@@ -51,8 +51,14 @@ alongside the category title. Local paths are relative to the `static` folder
 and automatically include the deployment base path; HTTPS image URLs are also
 supported. Omit `image`, or leave it empty, to keep a text-only header.
 
-## Additional templates
+## Assessment comparison text
 
+In expanded cards, "Up from" and "Down from" reflect the numeric change from
+the comparison observation, independently of whether the assessment is improved
+or worsened. Stable assessments retain "From", even when the numeric value
+changed. Not assessed and unavailable assessments also retain "From".
+
+## Additional templates
 
 The following semi-automated journalism (AKA "robo-journalism") templates are also available:
 

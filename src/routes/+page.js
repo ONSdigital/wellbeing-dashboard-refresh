@@ -299,6 +299,16 @@ export async function load({ fetch }) {
       december: 11,
     };
 
+    const monthMatch = str.match(/^([A-Za-z]+)\s+(\d{4})$/);
+    if (monthMatch) {
+      const monthIndex = monthIndexByName[monthMatch[1].toLowerCase()];
+      if (monthIndex === undefined) return new Date(NaN);
+      const year = Number(monthMatch[2]);
+      const start = new Date(year, monthIndex, 1);
+      const end = new Date(year, monthIndex + 1, 0);
+      return getMidpointDate(start, end);
+    }
+
     const buildCheckedDate = (year, monthIndex, day) => {
       if (!Number.isInteger(year) || !Number.isInteger(monthIndex) || !Number.isInteger(day)) {
         return null;
